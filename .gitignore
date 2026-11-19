@@ -148,6 +148,17 @@ build/
 # --- Private data ---
 _privado/
 
+# --- Credentials and secrets (never track, never package) ---
+.zenodo_token
+**/.zenodo_token
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+.secrets/
+
 # <<< REPO SLIM POLICY <<<
 
 # Serialized model arrays (regenerate with make pipeline)
