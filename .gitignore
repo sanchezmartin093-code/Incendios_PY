@@ -130,7 +130,6 @@ __pycache__/
 .Rproj.user/
 renv/library/
 renv/staging/
-.pixi/
 .venv/
 
 # --- OS / editor ---
