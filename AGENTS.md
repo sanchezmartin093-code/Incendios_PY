@@ -40,32 +40,33 @@ available; this file is the self-contained contract for this project.
 ## 2. Canonical commands
 
 ```bash
-make setup       # Install the locked environment (pixi or renv)
-make data        # Pull/verify raw data and hashes
-make pipeline    # Run the targets DAG; refresh metrics and hashes
+make help        # List available targets
 make test        # Run R and Python unit tests
-make bib-check   # Validate references.bib integrity and DOIs
-make audit       # Manuscript, editorial and infrastructure gates
-make render      # Compile identified DOCX/HTML (Zero-Computation)
-make anonymous   # Compile the blinded manuscript into revision_anonima/
-make mcp-test    # Self-test the Paper2Agent MCP server
-make all         # End-to-end reproduction
+make data        # Pull or verify raw data and hashes
+make eval
+make render      # Compile the deliverables
+make maestros    # Build the consolidated figure and table masters
+make submission  # Assemble the submission package
+make verify
+make normalize   # Normalize figure and table formats
+make clean       # Remove caches and temporary files
 ```
 
 ## 3. Canonical layout
 
 ```text
-config.yml            # Seed, design, EQUATOR guide, editorial profile
-data_contract.yml     # Raw-data schema, types and plausible ranges
-_targets.R / R/       # Analytical DAG and pipeline functions
-scripts/              # I/O, gates, export, editorial post-processing, MCP
-manuscrito/           # Single-source .qmd (en/ required; es/ optional for dissemination)
-entregables/          # Compiled deliverables and vector figures/tables
-datos/                # raw/ (immutable), processed/, outputs/metricas_clave.json
-docs/                 # SAP.md, CHECKLIST_<GUIDE>.md, protocols
-auditoria/            # HASHES.md + HASHES.sha256 and phase evidence folders
-modelos/              # ONNX / parameter tables / MCMC draws (never .pkl)
-tests/                # Unit tests and synthetic fixtures (datos_mock/)
+config.yml             # Seed, design, EQUATOR guide, editorial profile
+data_contract.yml      # Raw-data schema, types and plausible ranges
+src/                   # Pipeline functions (Python-first projects)
+scripts/               # I/O, gates, export, editorial post-processing, MCP
+manuscrito/            # Single-source .qmd (en/ required; es/ optional)
+entregables/           # Compiled deliverables and vector figures/tables
+datos/                 # raw/ (immutable), processed/, outputs/metricas_clave.json
+docs/                  # SAP.md, CHECKLIST_<GUIDE>.md, protocols
+auditoria/             # HASHES.md + HASHES.sha256 and phase evidence folders
+modelos/               # ONNX / parameter tables / MCMC draws (never .pkl)
+tests/                 # Unit tests and synthetic fixtures (datos_mock/)
+requirements-lock.txt  # Exact Python package versions
 ```
 
 ## 4. Agent behaviour
