@@ -6,3 +6,10 @@ repos:
       - id: check-added-large-files
         args: ["--maxkb=10240"]
       - id: check-merge-conflict
+  - repo: local
+    hooks:
+      - id: privacy-guard
+        name: privacy guard (credentials and private paths)
+        entry: python3 scripts/check_privacy.py
+        language: system
+        pass_filenames: true
