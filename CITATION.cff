@@ -1,15 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this software, methodology, or dataset, please cite it using the metadata below."
 title: "Incendios_PY: a reproducible computational framework for decoupled wildfire ignition and propagation benchmarking in the Gran Chaco"
-abstract: "Open-source pipeline for daily 1-km wildfire ignition and propagation modelling, including D2 target construction, monotonic Platt calibration, M2 fallback, spatial block validation, and FWI/INPE benchmarking."
+abstract: "Open-source pipeline for daily 1-km wildfire ignition and propagation modelling, including D2 target construction, monotonic Platt calibration, M2 fallback, spatial block validation, and FWI/INPE benchmarking. Revision R1 (v2.2.0) adds sensitivity analyses for target leakage, label masking, M3/M2 routing, MapBiomas lag, x86_64 runtime, false-positive land cover and the 25-km propagation envelope."
 type: software
 authors:
   - family-names: "Sánchez Insfrán"
     given-names: "Martín"
     orcid: "https://orcid.org/0000-0003-4138-9668"
     affiliation: "Independent Researcher, Asunción, Paraguay"
-version: 2.1.0
-date-released: 2026-10-28
+version: 2.2.0
+date-released: 2026-12-15
 doi: "10.5281/zenodo.23675104"
 repository-code: "https://github.com/sanchezmartin093-code/Incendios_PY"
 url: "https://github.com/sanchezmartin093-code/Incendios_PY"

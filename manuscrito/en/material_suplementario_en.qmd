@@ -1667,11 +1667,11 @@ Table S44. Distance structure of D2 propagation positives and managed-land share
 
 # Data availability {.unnumbered}
 
-Processed data, test predictions, trained models and derived tables are archived in the v2.0.1 data release (`Incendios_PY_data_v2.0.1.zip`, 1.18 GB) at [github.com/sanchezmartin093-code/Incendios_PY/releases/tag/v2.0.1](https://github.com/sanchezmartin093-code/Incendios_PY/releases/tag/v2.0.1) under CC BY 4.0 and indexed by the data concept DOI [10.5281/zenodo.23675278](https://doi.org/10.5281/zenodo.23675278). The v2.1.0 code and tabular artifacts are in the v2.1.0 GitHub release and in `tablas_maestro.xlsx`. Raw NASA FIRMS, ERA5-Land/CDS, MapBiomas, Hansen GFC and geoBoundaries data are obtained from their original providers under their own terms and are documented with SHA-256 hashes in `fuentes/MANIFIESTO_DATOS_v3.csv`. The archived test targets and probabilities are sufficient to regenerate every table and figure in this supplement without downloading the raw multi-terabyte archive.
+Processed data, test predictions, trained models and derived tables are archived in the v2.0.1 data release (`Incendios_PY_data_v2.0.1.zip`, 1.18 GB) at [github.com/sanchezmartin093-code/Incendios_PY/releases/tag/v2.0.1](https://github.com/sanchezmartin093-code/Incendios_PY/releases/tag/v2.0.1) under CC BY 4.0 and indexed by the data concept DOI [10.5281/zenodo.23675278](https://doi.org/10.5281/zenodo.23675278). The v2.2.0 code, revision sensitivity scripts and tabular artifacts (including Tables S38–S44) are in the v2.2.0 GitHub release and in `tablas_maestro.xlsx`; the superseded v2.1.0 release remains archived. Raw NASA FIRMS, ERA5-Land/CDS, MapBiomas, Hansen GFC and geoBoundaries data are obtained from their original providers under their own terms and are documented with SHA-256 hashes in `fuentes/MANIFIESTO_DATOS_v3.csv`. The archived test targets and probabilities are sufficient to regenerate every table and figure in this supplement without downloading the raw multi-terabyte archive.
 
 # Computer code availability {.unnumbered}
 
-- **Name of code:** `Incendios_PY` (v2.1.0)
+- **Name of code:** `Incendios_PY` (v2.2.0)
 - **Developer and contact address:** Martín Sánchez Insfrán, Independent Researcher, Asunción, Paraguay.
 - **Telephone:** +595 971 907 727
 - **E-mail:** sanchez.martin093@gmail.com
@@ -1680,7 +1680,7 @@ Processed data, test predictions, trained models and derived tables are archived
 - **Software required:** macOS 13+, Linux Ubuntu 22.04+, or Windows 11 with WSL2; Python 3.12+ with Polars, DuckDB, NumPy and the LightGBM C++ backend; pinned in `requirements-lock.txt`.
 - **Program language:** Python 3.12+.
 - **Program size:** 1.7 MB source tree (approximately 0.9 MB Python source); the public data asset is 1.18 GB compressed; the full working archive is 11 GB.
-- **Availability and license:** Freely available under the MIT License at [github.com/sanchezmartin093-code/Incendios_PY](https://github.com/sanchezmartin093-code/Incendios_PY). Code concept DOI: [10.5281/zenodo.23675104](https://doi.org/10.5281/zenodo.23675104); data concept DOI: [10.5281/zenodo.23675278](https://doi.org/10.5281/zenodo.23675278). The v2.1.0 source snapshot is the GitHub release; the Zenodo concept DOI currently resolves to v2.0.1.
+- **Availability and license:** Freely available under the MIT License at [github.com/sanchezmartin093-code/Incendios_PY](https://github.com/sanchezmartin093-code/Incendios_PY). Code concept DOI: [10.5281/zenodo.23675104](https://doi.org/10.5281/zenodo.23675104); data concept DOI: [10.5281/zenodo.23675278](https://doi.org/10.5281/zenodo.23675278). The v2.2.0 source snapshot is the GitHub release; the Zenodo concept DOI identifies the archived code series.
 - **Tests:** 76 tests pass with `python -m pytest -q tests`.
 
 # References {.unnumbered}

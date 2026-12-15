@@ -1,8 +1,8 @@
 # Checklist de envío
 
-**Revista:** Computers & Geosciences (Elsevier)
-**Manuscrito:** A reproducible computational framework for decoupled wildfire ignition and propagation benchmarking in the Gran Chaco (2018–2025)
-**Versión:** v2.1.0 (2026-10-29)
+**Revista:** Environmental Modelling & Software (Elsevier)
+**Manuscrito:** Decoupling Wildfire Ignition and Propagation in Subtropical Biomes: A Reproducible Machine-Learning Framework for Paraguay
+**Versión:** v2.2.0 (2026-12-15, revisión R1)
 **Autor:** Martín Sánchez Insfrán
 
 ## Archivos
@@ -24,9 +24,9 @@
 - [x] Funding y competing interests completos.
 - [x] Concept DOI de código y datos incluidos.
 - [x] Graphical abstract como archivo separado; no numerado en el cuerpo.
-- [x] Release de código v2.1.0 disponible en GitHub.
+- [x] Release de código v2.2.0 disponible en GitHub (revisión R1).
 - [x] Asset de datos v2.0.1 disponible en GitHub (`Incendios_PY_data_v2.0.1.zip`, 1.18 GB).
-- [ ] Depositar el código v2.1.0 en Zenodo; el DOI conceptual de código resuelve a v2.0.1.
+- [ ] Depositar la versión v2.2.0 en Zenodo; los DOI conceptuales de código y datos siguen activos.
 
 ## Comprobaciones
 
@@ -39,11 +39,11 @@
 - [x] Separadores de miles uniformes con espacio.
 - [x] Figuras maestras: 15 páginas y 15 marcadores.
 - [x] Figuras individuales: Figure_1–Figure_5 y Figure_S1–Figure_S10.
-- [x] Tablas maestras: 50 sheets, including `Index`.
+- [x] Tablas maestras: 65 sheets, including `Index`.
 - [x] Table 3 y tablas S6/S8/S27/S28 legibles tras el formateo DOCX.
 
 ## Revisión humana pendiente
 
 - [ ] Abrir los DOCX en Microsoft Word y revisar ecuaciones, tablas anchas y saltos de página.
 - [ ] Confirmar que el sistema editorial acepta los DOCX y los maestros como archivos complementarios.
-- [ ] Depositar el código v2.1.0 manualmente en Zenodo; el depósito automático no generó un DOI de versión.
+- [ ] Depositar la versión v2.2.0 manualmente en Zenodo; el depósito automático no generó un DOI de versión.

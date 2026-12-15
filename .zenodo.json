@@ -2,8 +2,8 @@
   "title": "Incendios_PY: a reproducible computational framework for decoupled wildfire ignition and propagation benchmarking in the Gran Chaco",
   "description": "<p>Open-source pipeline for daily 1-km wildfire ignition and propagation modelling in Paraguay. The release includes code for D2 target construction, biophysical gating, M3/M2 fallback inference, monotonic Platt calibration, spatial block validation, grouped bootstrap, and benchmarking against the full Canadian FWI and INPE Risco de Fogo. Raw third-party datasets are documented but not redistributed; processed data and trained models are deposited separately.</p>",
   "upload_type": "software",
-  "publication_date": "2026-10-28",
-  "version": "2.1.0",
+  "publication_date": "2026-12-15",
+  "version": "2.2.0",
   "creators": [
     {
       "name": "Sánchez Insfrán, Martín",
@@ -24,7 +24,7 @@
     "Gran Chaco",
     "Paraguay"
   ],
-  "notes": "Code archive v2.1.0 (2026-10-28). Processed data and trained models are deposited separately under the data concept DOI. Third-party raw data retain their original licenses. This version adds rolling-origin, seed/capacity stability, threshold, adversarial, negative-control, gate, sampling-ratio and VIIRS label-quality analyses, plus the robustness supplement note.",
+  "notes": "Code archive v2.2.0 (2026-12-15), major revision R1 for Environmental Modelling & Software. Processed data and trained models are deposited separately under the data concept DOI (v2.0.1 data asset). This revision adds the R1 sensitivity scripts 73-83 and Tables S38-S44 (permuted-label ablation, recurrence masking, M3/M2 routing diagnostic, MapBiomas lag, x86_64 benchmark, false-positive land cover and 25-km propagation diagnostics), revised Figure 1 with DEM and continental inset, refreshed supplementary figures, and the point-by-point response to reviewers.",
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.23675278",
@@ -32,7 +32,7 @@
       "resource_type": "dataset"
     },
     {
-      "identifier": "https://github.com/sanchezmartin093-code/Incendios_PY/releases/tag/v2.1.0",
+      "identifier": "https://github.com/sanchezmartin093-code/Incendios_PY/releases/tag/v2.2.0",
       "relation": "isSupplementTo",
       "resource_type": "software"
     }

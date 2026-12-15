@@ -72,8 +72,9 @@ def _curva(y, p, rejilla):
 
 
 def main():
+    plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"], "font.size": 10, "axes.titlesize": 11.5, "axes.labelsize": 10.5, "xtick.labelsize": 9.5, "ytick.labelsize": 9.5, "legend.fontsize": 9, "pdf.fonttype": 42})
     rejilla = np.linspace(0.0, 1.0, 201)
-    fig, axes = plt.subplots(2, 2, figsize=(11, 8.5), sharey=True)
+    fig, axes = plt.subplots(2, 2, figsize=(10.5, 8.0), sharey=True)
     filas = []
     paneles = [("Chaco", "ignicion"), ("Oriental", "ignicion"), ("Chaco", "propagacion"), ("Oriental", "propagacion")]
     for ax, (region, task) in zip(axes.ravel(), paneles):
@@ -116,7 +117,7 @@ def main():
     axes[0, 0].legend(fontsize=8, loc="best")
     fig.tight_layout()
     ruta = DIR_FIGURAS / "supp_fig06_sensibilidad_umbral"
-    fig.savefig(ruta.with_suffix(".png"), dpi=300, bbox_inches="tight")
+    fig.savefig(ruta.with_suffix(".png"), dpi=600, bbox_inches="tight")
     fig.savefig(ruta.with_suffix(".pdf"), bbox_inches="tight")
     plt.close(fig)
 

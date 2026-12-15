@@ -1,7 +1,7 @@
 ---
 title: "Title Page"
-subtitle: "Un marco computacional reproducible para el desacoplamiento y benchmarking de ignición y propagación de incendios en el Gran Chaco (2018–2025)"
-date: "2026-10-28"
+subtitle: "Desacoplamiento de la ignición y la propagación de incendios forestales en biomas subtropicales: un marco de aprendizaje automático reproducible para Paraguay"
+date: "2026-12-15"
 date-modified: today
 lang: es
 format:
@@ -21,23 +21,23 @@ format:
 # 1. Información del Manuscrito / Article Details
 
 - **Título Principal (Español):**  
-  *Un marco computacional reproducible para el desacoplamiento y benchmarking de ignición y propagación de incendios en el Gran Chaco (2018–2025)*
+  *Desacoplamiento de la ignición y la propagación de incendios forestales en biomas subtropicales: un marco de aprendizaje automático reproducible para Paraguay*
 - **Subtítulo (Español):**  
-  *Targets D2, inferencia con gating y fallback M2/M3, y benchmark abierto frente a Canadian FWI e INPE Risco de Fogo*
+  *Revisión R1: operador D2, inferencia M3/M2, análisis de sensibilidad y benchmark abierto frente a FWI e INPE*
 - **Title (English):**  
-  *A reproducible computational framework for decoupled wildfire ignition and propagation benchmarking in the Gran Chaco (2018–2025)*
+  *Decoupling Wildfire Ignition and Propagation in Subtropical Biomes: A Reproducible Machine-Learning Framework for Paraguay*
 - **Subtitle (English):**  
-  *D2 targets, M3/M2 inference and an open benchmark against Canadian FWI and INPE*
+  *Revision R1: D2 targets, M3/M2 inference, sensitivity analyses and an open benchmark against Canadian FWI and INPE*
 - **Título Corto / Running Head:**  
-  *Reproducible Decoupled Wildfire Benchmarking in the Gran Chaco*
+  *Decoupled Wildfire Ignition and Propagation in Subtropical Biomes*
 - **Revista Objetivo / Target Journal:**  
-  *Computers & Geosciences* (Elsevier, ISSN: 0098-3004)
+  *Environmental Modelling & Software* (Elsevier)
 - **Áreas Temáticas de la Revista:**  
-  *Computer Science Applications* & *Earth and Planetary Sciences*
+  *Environmental Modelling, Geospatial Computing & Wildfire Risk*
 - **Modalidad de Revisión / Peer Review Track:**  
-  Revisión de un solo anonimizado (*Single-Anonymized Peer Review*, política de C&G)
+  Revisión por pares de Elsevier (revisión R1)
 - **Tipo de Artículo / Article Type:**  
-  *Research Paper* (Metodología Computacional y Algorítmica en Geociencias)
+  *Research Paper* (revisión R1)
 
 ---
 
@@ -63,7 +63,7 @@ format:
 2. **Gated M3/M2 inference links calibration, spatial blocks and cost-loss.** (69 chars)
 3. **M3 outperforms full Canadian FWI and INPE under the same retrospective D2 test.** (71 chars)
 4. **Spatial block holdout shows where the hybrid model does not transfer.** (70 chars)
-5. **National inference runs in 3.47 s and 2.21 GB peak RAM on ARM64.** (62 chars)
+5. **National inference runs in 6.4 s and 1.5 GB peak RAM on x86_64.** (60 chars)
 
 ---
 
@@ -78,14 +78,14 @@ format:
 # 5. Resumen / Abstract & Keywords
 
 ### Resumen (Español)
-La predicción de incendios forestales mediante aprendizaje automático suele sufrir fugas espaciales y baja transferibilidad de los índices boreales a biomas subtropicales. Para Paraguay (2018–2025), presentamos D2, un operador computacional abierto que desacopla la ignición primaria de la propagación táctica, complementado con filtrado biofísico e inferencia en dos etapas con LightGBM (nowcasting M3; respaldo M2). En el test congelado 2024–2025, M3 alcanza un ROC-AUC de 0.8021/0.7534 (Chaco/Oriental), superando sustancialmente al Canadian Fire Weather Index (0.5059/0.5611) y al INPE Risco de Fogo (0.5266/0.4973); la propagación alcanza 0.9039/0.7859. La validación en bloques espaciales demuestra que la ventaja del modelo híbrido es temporal y no espacial. La baja precisión de ignición a escala poblacional (0.08 %/0.20 %) confirma su rol operacional en cribado y priorización de recursos antes que como alerta autónoma. El operador D2, la arquitectura de inferencia y el arnés de evaluación se publican como software abierto y reproducible.
+La predicción de incendios forestales en biomas subtropicales se complica por igniciones humanas agrupadas espacialmente, etiquetas escasas e índices meteorológicos de incendios boreales que se transfieren mal. Presentamos un marco computacional reproducible que desacopla la ignición primaria de la propagación táctica y la comparamos en las regiones secas Chaco y Oriental de Paraguay (2018–2025) en una grilla 1-km² utilizando detecciones de incendios activos VIIRS, meteorología ERA5-Land, mapas de combustible MapBiomas y antecedentes históricos causales. El operador D2 define objetivos disjuntos de ignición y propagación; Los modelos LightGBM de activación biofísica y de monótono restringido (M3 donde existe un historial de incendios, M2 como respaldo) se calibran en 2023 y se evalúan en la test congelado 2024–2025. El sistema es explícitamente un reanálisis retrospectivo de nowcast, no un pronóstico meteorológico numérico para el día siguiente. M3 alcanza ROC-AUC 0.8021/0.7534 (Chaco/Oriental), superando al Canadian Fire Weather Index (0.5059/0.5611) y INPE Risco de Fogo (0.5266/0.4973); la propagación llega a 0.9039/0.7859. Cuantificamos los umbrales de extrapolación espacial, la baja precisión de ignición a nivel de población (0.08 %/0.20 %), la sensibilidad al enmascaramiento de etiquetas y un control de etiqueta permutada impulsado por covariables estáticas. El arnés de evaluación combina reservas temporales, bloques espaciales 50-km con un búfer 20-km, intervalos de bootstrap agrupados por fechas, análisis de tiempo de entrega y pérdida de costos. El operador D2, los modelos y el arnés de evaluación se lanzan como software abierto y reproducible para auditoría, reejecución independiente de cada tabla reportada y reutilización en regiones subtropicales con escasez de datos.
 
-**Palabras clave:** Nowcasting de incendios; GeoAI; reproducibilidad; validación espacial; LightGBM; Gran Chaco.
+**Palabras clave:** Nowcast retrospectivo de incendios; GeoAI; reproducibilidad; validación espacial; LightGBM; Gran Chaco.
 
 ---
 
 ### Abstract (English)
-Wildfire machine learning often suffers from spatial leakage and poor transferability of boreal indices to subtropical biomes. Across Paraguay (2018–2025), we introduce D2, an open computational operator decoupling primary ignition from tactical propagation, paired with biophysical gating and two-stage LightGBM inference (M3 nowcasting; M2 fallback). On the frozen 2024–2025 test, M3 achieves ROC-AUC of 0.8021/0.7534 (Chaco/Oriental), outperforming the Canadian Fire Weather Index (0.5059/0.5611) and INPE Risco de Fogo (0.5266/0.4973); propagation reaches 0.9039/0.7859. Spatial block validation demonstrates that the hybrid gain is temporal rather than spatial. Low population ignition precision (0.08 %/0.20 %) confirms an operational role in screening and prioritization rather than stand-alone warnings. The D2 operator, inference architecture, and evaluation harness are released as open, reproducible software.
+Wildfire prediction in subtropical biomes is complicated by spatially clustered human ignitions, sparse labels and boreal fire-weather indices that transfer poorly. We present a reproducible computational framework that decouples primary ignition from tactical propagation and benchmark it across Paraguay's Dry Chaco and Oriental Region (2018–2025) on a 1-km² grid using VIIRS active-fire detections, ERA5-Land meteorology, MapBiomas fuel maps and causal historical priors. The D2 operator defines disjoint ignition and propagation targets; biophysical gating and monotone-constrained LightGBM models (M3 where fire history exists, M2 as fallback) are calibrated on 2023 and evaluated on the frozen 2024–2025 test. The system is explicitly a retrospective reanalysis nowcast, not a day-ahead numerical-weather forecast. M3 reaches ROC-AUC 0.8021/0.7534 (Chaco/Oriental), outperforming the Canadian Fire Weather Index (0.5059/0.5611) and INPE Risco de Fogo (0.5266/0.4973); propagation reaches 0.9039/0.7859. We quantify spatial-extrapolation limits, low population-level ignition precision (0.08 %/0.20 %), sensitivity to label masking and a permuted-label control driven by static covariates. The evaluation harness combines temporal holdout, 50-km spatial blocks with a 20-km buffer, date-grouped bootstrap intervals, lead-time and cost-loss analyses. The D2 operator, models and evaluation harness are released as open, reproducible software for audit, independent re-execution of every reported table and reuse in data-scarce subtropical regions.
 
 **Keywords:** Wildfire nowcasting; GeoAI; reproducibility; spatial cross-validation; LightGBM; Gran Chaco.
 
@@ -102,7 +102,7 @@ Wildfire machine learning often suffers from spatial leakage and poor transferab
 - **Lenguaje de Programación:** Python (con extensiones vectorizadas en C++ y Rust).
 - **Disponibilidad y Licencia:** Código abierto bajo Licencia MIT.
 - **Repositorio Oficial:** [https://github.com/sanchezmartin093-code/Incendios_PY](https://github.com/sanchezmartin093-code/Incendios_PY)
-- **Versión del release:** 2.1.0 (2026-10-28)
+- **Versión del release:** 2.2.0 (2026-12-15, revisión R1)
 - **DOI conceptual del Código:** [10.5281/zenodo.23675104](https://doi.org/10.5281/zenodo.23675104)
 - **DOI conceptual de los Datos:** [10.5281/zenodo.23675278](https://doi.org/10.5281/zenodo.23675278)
 
@@ -113,7 +113,7 @@ Todos los conjuntos de datos primarios utilizados son de acceso público interna
 3. **Cobertura vegetal y biomas:** objetivo MapBiomas Chaco y Bosque Atlántico; se usan mapas anuales de MapBiomas Colección 2 (2017–2023), unidos por año previo.
 4. **Pérdida de cobertura arbórea:** Hansen Global Forest Change GFC-2025 v1.13 ([earthenginepartners.appspot.com](https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/)).
 5. **Límites cartográficos nacionales:** Marco geoBoundaries ADM0 y ADM1 ([geoboundaries.org](https://www.geoboundaries.org/)).  
-Los datasets consolidados y procesados no se versionan en git; se documentan con hashes en `fuentes/MANIFIESTO_DATOS_v3.csv` y están archivados en el asset de datos v2.0.1 (`Incendios_PY_data_v2.0.1.zip`, 1.18 GB) bajo licencia CC BY 4.0, además del DOI conceptual de datos ([10.5281/zenodo.23675278](https://doi.org/10.5281/zenodo.23675278)).
+Los datasets consolidados y procesados no se versionan en git; se documentan con hashes en `fuentes/MANIFIESTO_DATOS_v3.csv` y están archivados en el asset de datos v2.0.1 (`Incendios_PY_data_v2.0.1.zip`, 1.18 GB) bajo licencia CC BY 4.0; el código, scripts de sensibilidad R1 y tablas S38–S44 están en el release v2.2.0 de GitHub, además de los DOI conceptuales de código y datos ([10.5281/zenodo.23675278](https://doi.org/10.5281/zenodo.23675278)).
 
 ### C. Financiamiento / Funding
 Esta investigación fue realizada como un desarrollo de investigación independiente y de acceso abierto autofinanciado por el autor. No se recibieron subvenciones específicas de organismos del sector público, comercial o sin fines de lucro.

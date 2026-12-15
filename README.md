@@ -46,7 +46,7 @@ Propagation is evaluated only in the `t-1` fire domain.
 - Tests: **76 pass** (pytest; 2 warnings).
 - CI: exact version pins in `requirements-lock.txt`; wheel hashes are a documented
   exception (`auditoria/fase2_seleccion_modelo/FASE2_0_LOCK_EXCEPTION.md`).
-- Public release: **v2.1.0** (2026-10-28): <https://github.com/sanchezmartin093-code/Incendios_PY/releases/tag/v2.1.0>.
+- Public release: **v2.2.0** (2026-12-15): <https://github.com/sanchezmartin093-code/Incendios_PY/releases/tag/v2.2.0> (R1 revision). Previous: v2.1.0 (2026-10-28).
 - Submission checklist: [`docs/CHECKLIST_ENVIO.md`](docs/CHECKLIST_ENVIO.md).
 
 ## Installation
@@ -274,7 +274,7 @@ licenses and terms.
 ## Code and data availability
 
 - Source code: <https://github.com/sanchezmartin093-code/Incendios_PY>
-- Release: **v2.1.0** (2026-10-28) — <https://github.com/sanchezmartin093-code/Incendios_PY/releases/tag/v2.1.0>
+- Release: **v2.2.0** (2026-12-15) — <https://github.com/sanchezmartin093-code/Incendios_PY/releases/tag/v2.2.0> (previous: v2.1.0)
 - Code concept DOI: [`10.5281/zenodo.23675104`](https://doi.org/10.5281/zenodo.23675104).
 - Data concept DOI: [`10.5281/zenodo.23675278`](https://doi.org/10.5281/zenodo.23675278).
 - License: MIT.
@@ -299,7 +299,7 @@ licenses and terms.
 6. The model is a nowcast/hindcast: weather features are same-day.
 7. Ignition population precision is very low; operational use must be prioritised
    and evaluated prospectively.
-8. A coupled t-1 comparator and a full 15/25/35-km × 7/10/14-d D2 sensitivity are reported in Tables S19–S20; external-country validation is not included yet.
+8. A coupled t-1 comparator and a full 15/25/35-km × 7/10/14-d D2 sensitivity are reported in Tables S19–S20; an exploratory cross-country trial in Formosa (Table S34) did not meet the pre-registered transport threshold.
 
 ## Tests
 
@@ -312,7 +312,7 @@ calibration, metrics, bootstrap resampling and the alert layer.
 
 ## Citation
 
-See `CITATION.cff`. Cite the v2.1.0 release (2026-10-28) and the concept DOIs.
+See `CITATION.cff`. Cite the v2.2.0 release (2026-12-15) and the concept DOIs.
 
 ## License
 

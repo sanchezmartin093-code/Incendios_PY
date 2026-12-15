@@ -266,7 +266,8 @@ def _md(df):
 
 
 def _fig(y, probs):
-    fig, axes = plt.subplots(1, 2, figsize=(10, 4.2))
+    plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"], "font.size": 10, "axes.titlesize": 11.5, "axes.labelsize": 10.5, "xtick.labelsize": 9.5, "ytick.labelsize": 9.5, "legend.fontsize": 9, "pdf.fonttype": 42})
+    fig, axes = plt.subplots(1, 2, figsize=(10.2, 4.3))
     for name, p in probs.items():
         fpr, tpr, _ = roc_curve(y, p)
         axes[0].plot(fpr, tpr, label=f"{name} ({roc_auc_score(y, p):.3f})")
@@ -275,11 +276,11 @@ def _fig(y, probs):
     axes[0].plot([0, 1], [0, 1], "k--", lw=0.8)
     axes[0].set_xlabel("False positive rate"); axes[0].set_ylabel("True positive rate"); axes[0].set_title("Boquerón — ROC")
     axes[1].set_xlabel("Recall"); axes[1].set_ylabel("Precision"); axes[1].set_title("Boquerón — PR")
-    axes[0].legend(fontsize=8); axes[1].legend(fontsize=8)
+    axes[0].legend(fontsize=9); axes[1].legend(fontsize=9)
     for ax in axes: ax.grid(alpha=0.25)
     fig.tight_layout()
     ruta = DIR_FIGURAS / "supp_fig09_external_boqueron"
-    fig.savefig(ruta.with_suffix(".png"), dpi=300, bbox_inches="tight")
+    fig.savefig(ruta.with_suffix(".png"), dpi=600, bbox_inches="tight")
     fig.savefig(ruta.with_suffix(".pdf"), bbox_inches="tight")
     plt.close(fig)
 

@@ -55,6 +55,7 @@ if [[ "$STAGE" == "benchmark" || "$STAGE" == "all" ]]; then
   run_py scripts/65_nubes_era5.py
   run_py scripts/66_gate_sin_gate.py
   run_py scripts/67_muestreo_1_20_real.py
+  run_py scripts/83_refrescar_figuras_suplementarias.py
 fi
 
 if [[ "$STAGE" == "docs" || "$STAGE" == "all" ]]; then

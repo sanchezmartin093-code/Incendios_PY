@@ -21,8 +21,8 @@ editorial:
     abstract_min_palabras: 150
     abstract_max_palabras: 250
     cuerpo_max_palabras: 5500
-    max_figuras_tablas_total: 8
-    max_referencias: 60
+    max_figuras_tablas_total: 12
+    max_referencias: 80
     accion_limites: advertencia
   requisitos_adicionales:
     title_page_separada: true

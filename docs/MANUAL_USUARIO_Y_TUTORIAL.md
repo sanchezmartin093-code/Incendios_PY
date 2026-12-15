@@ -154,14 +154,14 @@ The check compares the 100 frozen artifacts against `auditoria/fase5_candidato_f
 
 Cite the code concept DOI `10.5281/zenodo.23675104`, the data concept DOI
 `10.5281/zenodo.23675278` and the manuscript. The current Zenodo records are
-v2.0.1; the v2.1.0 code release is on GitHub. The identifiers are also available
+v2.0.1; the v2.2.0 code release is on GitHub. The identifiers are also available
 in `CITATION.cff`. The Zenodo concept DOIs identify the archived code and data series.
 
 ---
 
 ## Quick tutorial: reproduce one table and one alert
 
-This tutorial assumes the v2.1.0 data archive is placed next to the repository.
+This tutorial assumes the v2.0.1 data archive is placed next to the repository.
 
 ### A. Reproduce the gated M3/M2 table
 
