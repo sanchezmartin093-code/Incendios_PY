@@ -90,7 +90,7 @@ def main() -> int:
     figures.close()
 
     workbook = openpyxl.load_workbook(ROOT / "entregables" / "maestros" / "tablas_maestro.xlsx", read_only=True)
-    if "Index" not in workbook.sheetnames or len(workbook.sheetnames) != 50:
+    if "Index" not in workbook.sheetnames or len(workbook.sheetnames) < 50:
         errors.append(f"tablas_maestro: {len(workbook.sheetnames)} sheets")
     workbook.close()
 

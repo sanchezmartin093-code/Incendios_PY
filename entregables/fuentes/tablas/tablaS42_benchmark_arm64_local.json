@@ -1,0 +1,14 @@
+{
+  "label": "arm64_local",
+  "python_arch": "arm64",
+  "proc_translated": "0",
+  "host_cpu": "Apple M5",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "polars": "2.1.0",
+  "lightgbm": "4.7.0",
+  "n_cells": 400006,
+  "fecha": "2024-09-09",
+  "peak_rss_mb": 1588.7
+}

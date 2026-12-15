@@ -3,12 +3,11 @@ diseno_estudio: observacional
 # TODO: confirm the EQUATOR guideline for this study.
 guia_equator: TRIPOD
 editorial:
-  journal: International Journal of Biometeorology
-  slug: springer_ijb
-  descripcion: International Journal of Biometeorology (Springer Nature) - Original
-    Paper
+  journal: Environmental Modelling & Software
+  slug: elsevier_ems
+  descripcion: Environmental Modelling & Software (Elsevier) - Research Paper
   posicion_artefactos: incrustada
-  estilo_citas: springer-basic-author-date
+  estilo_citas: elsevier-harvard
   formato_docx:
     fuente: Times New Roman
     tamano_pt: 12
@@ -16,7 +15,7 @@ editorial:
     margen_cm: 2.54
     lineas_numeradas: true
     tablas_apa: true
-    running_head: Int J Biometeorol Submission
+    running_head: Environmental Modelling & Software
   limites:
     abstract_tipo: no-estructurado
     abstract_min_palabras: 150

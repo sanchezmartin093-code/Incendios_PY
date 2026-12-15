@@ -1,0 +1,7 @@
+split,region,n_original,n_pos_original,n_masked,pct_masked
+train,Chaco,498762,45342,1172,0.235
+train,Oriental,505219,45929,3978,0.787
+val,Chaco,97383,8853,252,0.259
+val,Oriental,91124,8284,525,0.576
+test,Chaco,176616,16056,310,0.176
+test,Oriental,199936,18176,995,0.498

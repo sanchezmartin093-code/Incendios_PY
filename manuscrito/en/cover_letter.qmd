@@ -1,6 +1,6 @@
 ---
 title: "Cover Letter to the Editor-in-Chief"
-date: "2026-11-04"
+date: "2026-12-15"
 format:
   html:
     theme: cosmo
@@ -9,18 +9,18 @@ format:
     toc: false
 ---
 
-**Date:** November 4, 2026  
+**Date:** December 15, 2026  
 
 **To:**  
 Prof. Daniel P. Ames  
 Editor-in-Chief, *Environmental Modelling & Software*  
 Elsevier Science  
 
-**Subject:** Submission of original research paper titled *"A reproducible computational framework for decoupled wildfire ignition and propagation benchmarking in the Gran Chaco (2018–2025): D2 targets, M3/M2 inference, and an open benchmark against Canadian FWI and INPE"*  
+**Subject:** Submission of original research paper titled *"Decoupling Wildfire Ignition and Propagation in Subtropical Biomes: A Reproducible Machine-Learning Framework for Paraguay"*  
 
 Dear Prof. Ames,
 
-Please find enclosed my original research manuscript entitled **"A reproducible computational framework for decoupled wildfire ignition and propagation benchmarking in the Gran Chaco (2018–2025): D2 targets, M3/M2 inference, and an open benchmark against Canadian FWI and INPE"**, which I submit for consideration as a **Research Paper** in *Environmental Modelling & Software*.
+Please find enclosed my original research manuscript entitled **"Decoupling Wildfire Ignition and Propagation in Subtropical Biomes: A Reproducible Machine-Learning Framework for Paraguay"**, which I submit for consideration as a **Research Paper** in *Environmental Modelling & Software*.
 
 Given *Environmental Modelling & Software*’s international leadership in software architecture, reproducible model assessment, and computational environmental forecasting, I believe the journal represents the ideal home for this contribution. The study develops, benchmarks, and openly releases an auditable high-performance computational pipeline designed to overcome pervasive spatial shortcut learning and model transferability failures in subtropical wildfire risk estimation.
 

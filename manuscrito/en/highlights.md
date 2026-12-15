@@ -4,4 +4,4 @@
 - Gated M3/M2 inference links calibration, spatial blocks and cost-loss.
 - M3 outperforms full Canadian FWI and INPE under the same retrospective D2 test.
 - Spatial block holdout shows where the hybrid model does not transfer.
-- National inference runs in 3.47 s and 2.21 GB peak RAM on ARM64.
+- National inference runs in 6.4 s (x86_64) and 1.5 GB peak RAM.

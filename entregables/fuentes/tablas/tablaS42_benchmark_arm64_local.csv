@@ -1,0 +1,5 @@
+etapa,tiempo_s,label,python_arch,proc_translated,host_cpu,platform,python,numpy,polars,lightgbm,n_cells,fecha,peak_rss_mb
+"1. Ingesta, priors causales y gating",1.425,arm64_local,arm64,0,Apple M5,macOS-27.2.1-arm64-arm-64bit,3.12.16,2.5.4,2.1.0,4.7.0,400006,2024-09-09,1588.7
+2. Inferencia dual LightGBM,0.538,arm64_local,arm64,0,Apple M5,macOS-27.2.1-arm64-arm-64bit,3.12.16,2.5.4,2.1.0,4.7.0,400006,2024-09-09,1588.7
+3. Agregación y boletín,0.024,arm64_local,arm64,0,Apple M5,macOS-27.2.1-arm64-arm-64bit,3.12.16,2.5.4,2.1.0,4.7.0,400006,2024-09-09,1588.7
+TOTAL PIPELINE NACIONAL,1.987,arm64_local,arm64,0,Apple M5,macOS-27.2.1-arm64-arm-64bit,3.12.16,2.5.4,2.1.0,4.7.0,400006,2024-09-09,1588.7

@@ -1,0 +1,9 @@
+label,python_arch,proc_translated,host_cpu,platform,etapa,tiempo_s,peak_rss_mb,n_cells,fecha,python,numpy,polars,lightgbm
+arm64_local,arm64,0,Apple M5,macOS-27.2.1-arm64-arm-64bit,"1. Ingesta, priors causales y gating",1.425,1588.7,400006,2024-09-09,3.12.16,2.5.4,2.1.0,4.7.0
+arm64_local,arm64,0,Apple M5,macOS-27.2.1-arm64-arm-64bit,2. Inferencia dual LightGBM,0.538,1588.7,400006,2024-09-09,3.12.16,2.5.4,2.1.0,4.7.0
+arm64_local,arm64,0,Apple M5,macOS-27.2.1-arm64-arm-64bit,3. Agregación y boletín,0.024,1588.7,400006,2024-09-09,3.12.16,2.5.4,2.1.0,4.7.0
+arm64_local,arm64,0,Apple M5,macOS-27.2.1-arm64-arm-64bit,TOTAL PIPELINE NACIONAL,1.987,1588.7,400006,2024-09-09,3.12.16,2.5.4,2.1.0,4.7.0
+x86_64_ubuntu,x86_64,unknown,AMD EPYC 7763 64-Core Processor,Linux-7.0.0-1020-azure-x86_64-with-glibc2.43,"1. Ingesta, priors causales y gating",4.772,1529.1,400006,2024-09-09,3.12.16,2.5.4,2.1.0,4.7.0
+x86_64_ubuntu,x86_64,unknown,AMD EPYC 7763 64-Core Processor,Linux-7.0.0-1020-azure-x86_64-with-glibc2.43,2. Inferencia dual LightGBM,1.567,1529.1,400006,2024-09-09,3.12.16,2.5.4,2.1.0,4.7.0
+x86_64_ubuntu,x86_64,unknown,AMD EPYC 7763 64-Core Processor,Linux-7.0.0-1020-azure-x86_64-with-glibc2.43,3. Agregación y boletín,0.059,1529.1,400006,2024-09-09,3.12.16,2.5.4,2.1.0,4.7.0
+x86_64_ubuntu,x86_64,unknown,AMD EPYC 7763 64-Core Processor,Linux-7.0.0-1020-azure-x86_64-with-glibc2.43,TOTAL PIPELINE NACIONAL,6.398,1529.1,400006,2024-09-09,3.12.16,2.5.4,2.1.0,4.7.0

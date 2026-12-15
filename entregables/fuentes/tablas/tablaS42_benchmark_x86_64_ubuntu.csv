@@ -1,0 +1,5 @@
+etapa,tiempo_s,label,python_arch,proc_translated,host_cpu,platform,python,numpy,polars,lightgbm,n_cells,fecha,peak_rss_mb
+"1. Ingesta, priors causales y gating",4.772,x86_64_ubuntu,x86_64,unknown,AMD EPYC 7763 64-Core Processor,Linux-7.0.0-1020-azure-x86_64-with-glibc2.43,3.12.16,2.5.4,2.1.0,4.7.0,400006,2024-09-09,1529.1
+2. Inferencia dual LightGBM,1.567,x86_64_ubuntu,x86_64,unknown,AMD EPYC 7763 64-Core Processor,Linux-7.0.0-1020-azure-x86_64-with-glibc2.43,3.12.16,2.5.4,2.1.0,4.7.0,400006,2024-09-09,1529.1
+3. Agregación y boletín,0.059,x86_64_ubuntu,x86_64,unknown,AMD EPYC 7763 64-Core Processor,Linux-7.0.0-1020-azure-x86_64-with-glibc2.43,3.12.16,2.5.4,2.1.0,4.7.0,400006,2024-09-09,1529.1
+TOTAL PIPELINE NACIONAL,6.398,x86_64_ubuntu,x86_64,unknown,AMD EPYC 7763 64-Core Processor,Linux-7.0.0-1020-azure-x86_64-with-glibc2.43,3.12.16,2.5.4,2.1.0,4.7.0,400006,2024-09-09,1529.1
