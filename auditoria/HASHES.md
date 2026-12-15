@@ -1,8 +1,8 @@
 # SHA-256 hash audit
 
-- Generado: 2026-10-29T17:56:32
-- Commit: `a683b59ed56a227165ae80fe1f75259102abd888 (working tree with uncommitted changes)`
-- Archivos: 275
+- Generado: 2026-12-15T12:34:30
+- Commit: `f825228b0255f65e23a9360f744b2fdbcdf36b87`
+- Archivos: 305
 
 | Archivo | SHA-256 |
 |---|---|
@@ -11,8 +11,8 @@
 | `CITATION.cff` | `36be86bcb54200de68263d88c8961eef9d154588cc28c09a57e4104160332c6e` |
 | `LICENSE` | `a86a8344102356a5d348f74c4294c3b2db530e8cdbe4bf3214e83ac4491bf6d2` |
 | `Makefile` | `f1f3c662009e79fbb286a944207c632f7068e3b7f7235fb0f2b73262357427d3` |
-| `README.md` | `7e2e9feb95360f0c3bff6b5b23b95c4d27c8c7aa2ecf8dec0254ca7a7146a169` |
-| `_quarto.yml` | `4271eebc9561a045c3424f72839ea9350a97497214bc532fe1ef631899baff7a` |
+| `README.md` | `ee21e7129be868ff9f462f5f97aaf77a3a3295221ad75c218ee1fcc786d499c4` |
+| `_quarto.yml` | `4e3cceee18d826411f1ec3360001d0ac6218df3d3ba5f6927d68ffa955f901e3` |
 | `auditoria/g0_externa/H4_comparacion_chaco.md` | `aa72b64b68244bd88f546ccd02f33f3ecdfece619d4bec147d4211992a5f89c0` |
 | `auditoria/g0_externa/H4_shares.csv` | `9330085db22ad0456595718655cac5dfbd33baa6a191e605a8250321cc135a55` |
 | `auditoria/g0_externa/H6_auditoria_visual.md` | `27ae3f048dac8c5dcc62d887b2773fd69208a8a9e757059426d30965d548d9ac` |
@@ -38,27 +38,29 @@
 | `auditoria/g0_externa/sensibilidad_buffer_g0.csv` | `4e054e370c802b42d559415e7a8a45b39d301b01f44f699ab3492c7f3a932c65` |
 | `docs/ADR_AUDITORIA.md` | `3744e29bf8f802cc5dac23e4d001403530b5c3667dc372bef35752306bfdf047` |
 | `docs/CHECKLIST_ENVIO.md` | `a6d3e8090331c5798d42d8b83d54f4bdfa9f91282b4be00035951e0c5c1efe8c` |
+| `docs/CHECKLIST_TRIPOD.md` | `a8e355947e1070ce93c7d87ef373ade40473327d4f65b76351938bc0bacd4fcf` |
 | `docs/HISTORIAL_PLANES.md` | `275ad132a1ec2b9f198d8f6da0c5581507ee50d16f192d657d7c2acdb8e4d631` |
 | `docs/MANUAL_USUARIO_Y_TUTORIAL.md` | `f3e479d0013ffe853c15b2b415cccd923207d3769f04d83c494fdbab8c8fe704` |
 | `docs/PROTOCOLOS_METODOLOGICOS.md` | `aeb466783d917e438df54dae7c522c822ac88b71083d492ce28a80044bc2910e` |
+| `docs/PROTOCOLO_DESIDENTIFICACION.md` | `f70c01ec47dc480fe73e1313a07d416288dd48b0bf704a5078594b2b8c368cba` |
+| `docs/RESULTADOS_FASE1_R1.md` | `bf6f72ce7bab787cbe207bb4df452d7d2addcc47ae28f5445a9033ccad1dfbea` |
+| `docs/SAP.md` | `5a60ef2793ec7a9494561f51ea6e8a105e065bd6a5b862e29b7beecba94fab6b` |
 | `entregables/README.md` | `19c0976f7d8940381bbcc20fbcd71c69f432ad317509f91313066397bc7b34c2` |
-| `entregables/en/cover_letter.docx` | `5a435f3a437a289ceaf66118571472952723b4c9316602a01c121549c73179a4` |
-| `entregables/en/highlights.docx` | `e99dcaaa6009fce09b77f0cae7b349721d41be06c35d49193c473c9abfc259e7` |
-| `entregables/en/manuscrito_en.docx` | `c1d5865da11e7fa073568d932c5900b7a28d25fbb8b4acf5c7545edaa87f1426` |
-| `entregables/en/material_suplementario_en.docx` | `2d6d4d0850bc1b58fd3c3429b0510bb14113eb5fdfc2d7fc32bfefc5fb2b7455` |
-| `entregables/en/material_suplementario_navegable.docx` | `f625151538feab04678ff567c9e2cf1aacb167a830718a956af99868c748e009` |
-| `entregables/es/manuscrito.docx` | `4cd4501a96f807ff2c408782eb5bd524e75d1364cdd78122112b4e60fa1d50c5` |
-| `entregables/es/material_suplementario.docx` | `da4abe297386809370ee99caf041b74d655159c73c2e03e74a07b28aab98d791` |
-| `entregables/es/title_page.docx` | `da3391dde112af1e11b7546b7ff0fb84b873afa4ac3e11896b6a0f8d6d0c5751` |
+| `entregables/en/cover_letter.docx` | `3bf1359a84dce4d68c0c2f2282cc999bc8cfff1f2f01a66ae3ac7e9d708b73b1` |
+| `entregables/en/highlights.docx` | `fb00819c6eabc835b6a09b42d522c0230b6201796b713041f59559ab27f52e88` |
+| `entregables/en/manuscrito_en.docx` | `aed52a8a157ab8914d9eb1d172cd7cca09cbeb48b73bc6ed5449032920bc49aa` |
+| `entregables/en/material_suplementario_en.docx` | `0dcfefc913cbaa15caab1b21f1679ad1f91fdf6234facc15cd301119b491d5b9` |
+| `entregables/en/material_suplementario_navegable.docx` | `99ecb48222d10da140ee1a2e5089bbcd2123808831579a82f37cdaa3019ce1c2` |
+| `entregables/en/response_to_reviewers_en.docx` | `426d76f0dbd50c8129c535e428014182a6d35fba20e10db163f267cdf8af18d7` |
 | `entregables/fuentes/figuras/fig01_arquitectura_impacto_nature.png` | `07bed0a42c5e5af24e4738afb4dbb369102ca8cb54cea13156577180877e8ea4` |
 | `entregables/fuentes/figuras/fig01_framework_conceptual.png` | `13825fdac661db03ecf2d543e4401be57d25b707942b4f1795bbe288e43f3d46` |
-| `entregables/fuentes/figuras/fig01_macro_regiones_cobertura.png` | `78134ca3c36f189071bdfd758005c3115a2cbcaefec217f8f69ab7cfceb56ab0` |
-| `entregables/fuentes/figuras/fig02_curvas_roc_pr_test.png` | `bc8d1625d63a0c2214b4daa376f9eb3070b1762121ac9c69e361f6ba0163036d` |
-| `entregables/fuentes/figuras/fig03_mapa_riesgo_operativo_nacional.png` | `012324f78581d0c4073b275a1ccfbf10f98c6cfe43678fe9712ec2a9d0255b31` |
+| `entregables/fuentes/figuras/fig01_macro_regiones_cobertura.png` | `e63eb420bbbe842a8412f838a0c6b56c2135cdfc880f7214eed15f587be8b52c` |
+| `entregables/fuentes/figuras/fig02_curvas_roc_pr_test.png` | `cfe55885da19018a2b83ee72389e5b033aed7327a299191c295b30647db003a8` |
+| `entregables/fuentes/figuras/fig03_mapa_riesgo_operativo_nacional.png` | `509013d14bd66777a2093f85df948511f3ace7bf8c47218cb145c507d36fe2fe` |
 | `entregables/fuentes/figuras/fig04_shap_comparativa_chaco_vs_oriental.png` | `2e485000abda32db26157ab4c46e6c4a1ad59dbd196a76e5fafeb4fde97243f4` |
 | `entregables/fuentes/figuras/fig04_shap_importancia_chaco.png` | `07446a5155733f7c66519ece27505726335f009aef17f9c9918c97c2e1d26d53` |
 | `entregables/fuentes/figuras/fig04_shap_importancia_oriental.png` | `2a99ba03586cc2b1222f66d28013ddaaa49127d6587a4235814c1c0078b3bbf8` |
-| `entregables/fuentes/figuras/fig05_benchmarking_curvas_roc_pr.png` | `6bb2292c4c067ef79f9042e893ff53a3e3a89844b74a46fbaee8d8f0c8deefc8` |
+| `entregables/fuentes/figuras/fig05_benchmarking_curvas_roc_pr.png` | `22c86e206cd10d25718f7659ff5123ad1aef8cd461254704a8eb4c3762b17a53` |
 | `entregables/fuentes/figuras/fig07_ablacion_biofisico_vs_hibrido.png` | `d45850b1f816095bd0d17138a5b3c9253a863d6ed28421001de7265365fb831d` |
 | `entregables/fuentes/figuras/fig08_cost_loss.png` | `dd07963a1ffac6981587bbda8c459276f060c0559863bf5673523bd67973739c` |
 | `entregables/fuentes/figuras/modo1_regional.png` | `2801f53c7ca7d3ff84c134ec1c643a23fd028bc00176202f0361828ef0ff3c80` |
@@ -138,30 +140,44 @@
 | `entregables/fuentes/tablas/tablaS34_validacion_externa_formosa.csv` | `c71c21ff5f437f70a6fcc2e8f644d4c89d5442d5871a5e3f561a2f068b0d28fb` |
 | `entregables/fuentes/tablas/tablaS34b_arm_formosa.csv` | `31ff4823c2fda33bc4ad5bebbc105d4da1427212aa32a88947b1d69834e15d00` |
 | `entregables/fuentes/tablas/tablaS34c_clasicos_formosa.csv` | `38a11a2b8520bcd0552a218059e439fc1190c580cde3e8e742d7af3af6779d51` |
+| `entregables/fuentes/tablas/tablaS38_control_permutado_familias.csv` | `9a4d82647d73885367dcda47b5352d9b081c50a672d8b9aed35ff24dbac712e6` |
+| `entregables/fuentes/tablas/tablaS38_control_permutado_importancia.csv` | `5b3648f849aad3870e9d03f9a2a56d4b66b21bb19119acc09ce576a38933e0a5` |
+| `entregables/fuentes/tablas/tablaS38_control_permutado_semillas.csv` | `7c6fb8ade2c86d50216652958c7a20a6312e61adabc19b7b31d1a890edcf3f12` |
+| `entregables/fuentes/tablas/tablaS39_enmascaramiento_recurrencias.csv` | `cf0ff28d941039f5c7fccd55739fa52ce7d8fecd2cc1629998c77e847d2b7f24` |
+| `entregables/fuentes/tablas/tablaS39_enmascaramiento_recurrencias_conteos.csv` | `51274a1f571df7555329b7fe190ad1ee60857cabca26c3446f3f3553029a67b7` |
 | `entregables/fuentes/tablas/tablaS3_desglose_departamental.csv` | `c42cad80fe72bbe04b1c27875b0a4887c442b89c437fba77aa72d8ba1708b321` |
 | `entregables/fuentes/tablas/tablaS3_sensibilidad_buffer.csv` | `46b9b76ca629b709342ce1b6cde671b38d22bdf617ec1547c6707d0c94d8099b` |
+| `entregables/fuentes/tablas/tablaS40_diagnostico_ruteo_politicas.csv` | `8d36b2765a13251f9cf304e5e69640701981c3be56d135bc330ef2a6dd54a1cd` |
+| `entregables/fuentes/tablas/tablaS40_diagnostico_ruteo_subgrupos.csv` | `912a7fd2803b86fd9059db3fb4f71e226ad5891e05a0b2d5efe73aef5ab37648` |
+| `entregables/fuentes/tablas/tablaS41_rezago_mapbiomas_cambios.csv` | `c281d684f00ece6705073ceacba9bd051ce92d00c025f40e3ff848642ede564a` |
+| `entregables/fuentes/tablas/tablaS41_rezago_mapbiomas_sensibilidad.csv` | `ab1c9f672f79bf1805efc8b20810c42806da65aa9f8165234d99fa7337ec9b69` |
+| `entregables/fuentes/tablas/tablaS42_benchmark_arm64_local.csv` | `706d6a264f56c1dfe915b33f90ce4e5d37e4e97cdeda6b5ea438bb5381b9d834` |
+| `entregables/fuentes/tablas/tablaS42_benchmark_computacional_arquitectura.csv` | `b64a18fe86babd0098e589480d8c62a47f8985377188079b0729c0a46cc86ea0` |
+| `entregables/fuentes/tablas/tablaS42_benchmark_x86_64_ubuntu.csv` | `99bc869366223643edb339bfbd3b1445c13c181c89c2b8157c19da773f56de02` |
+| `entregables/fuentes/tablas/tablaS43_falsos_positivos_cobertura.csv` | `7caa57b88a2e1142928b9669cb1e28acd64dc0397a5c15eaa022b4aaf5da8351` |
+| `entregables/fuentes/tablas/tablaS44_diagnostico_radio_propagacion.csv` | `714b981635fb8c6b26726c306dfa0c670ea3ae90eada98ce9b3afb8145d85feb` |
 | `entregables/fuentes/tablas/tablaS4_perfil_computacional.csv` | `4b772a7f6a29304f7269755263c8db2f2c404fdc98bbe8af42a5de925adb6f7d` |
 | `entregables/fuentes/tablas/tablaS5_prediccion_conforme.csv` | `c4d82a7a6ba11e30cfda27b3dc53ece7bc31a554494dae39fbf5472bea411c34` |
-| `entregables/maestros/figuras_maestro.pdf` | `311e30af707f3f77435f9778e3608aaa43c0a1cfdd6f4e52513bd4ad15c6f66e` |
+| `entregables/maestros/figuras_maestro.pdf` | `9d401cad2ff7d666002bc2ae73f35bd475d4cd59ccef4b2b739ebb4def2f18f4` |
 | `entregables/maestros/graphical_abstract.png` | `9917366ef6d361f7767b41dec0d0beb24824c118e2212f5c67b726a06797409f` |
-| `entregables/maestros/tablas_maestro.xlsx` | `44f5d87ad3114cbb96ccc0c6d9faa78f042957f07e3c9f695fe62e468866f0c5` |
-| `entregables/web/cover_letter.html` | `058b6f6e72a894b455e71643b48693dbcbc265924b4e93b2dd3e70a6d2f1d83b` |
+| `entregables/maestros/tablas_maestro.xlsx` | `33b192ae02c8e8e8c60876eca608fb32d62bde568688ec3b93e4dace84695e60` |
+| `entregables/web/cover_letter.html` | `3d2b762a1acfd2482874d001abc2fba36fd18def2ab8195ccff5e6be0dd42ef4` |
 | `entregables/web/dashboard_alerta_interactivo.html` | `a30b60a2cd074cee0deffe58b1fe2e9822ce46c502c0bb627efe0d6da8a4b982` |
-| `entregables/web/manuscrito_en.html` | `e8c229e0ebd502cfcd30d5bf7856ebe0e7523c34296a071bfef7d68d99c26567` |
+| `entregables/web/manuscrito_en.html` | `2b28afe21818e9c33989f007c1a524aa274b0584c4bf8197e1f4d0b1895a5b57` |
 | `entregables/web/manuscrito_es.html` | `da270087d25341f69d2f15d2382ff7f219b5fc3c854b8ff5abd199cb6aadd57c` |
 | `entregables/web/material_suplementario_en.html` | `ba6d3047c6adec24fe84784d6b2c3ae285376bf46bd97ede6997d8fef1fe49ad` |
 | `entregables/web/material_suplementario_es.html` | `1f45c02ede0da25f50f719c520a9eb51ba44bba375b1708fc689d4ccc61493c3` |
 | `entregables/web/title_page.html` | `feee9af86fcda0473ea6bbd5d4514f2a101f2c02f5bdbc72c146cf3ba150717c` |
 | `manuscrito/assets/apa.csl` | `3917def5fc951b104d64216c3373096042368b9704ba269ca83c14ebaba889fc` |
 | `manuscrito/assets/elsevier-harvard.csl` | `71e5cbd5906f4c1a03f0772a3d8b014ac06fe3f87a848397b94c66139003568c` |
-| `manuscrito/assets/references.bib` | `d65698eb3393e8dc87b2f1c830bc7c3dd081d8b7adf8912b7285df2419ee99ab` |
-| `manuscrito/en/cover_letter.qmd` | `fa0bcbc48f1ef0595b4025f2e05697cc9cf9a1a84f2ab3085ca55c30fb2f4891` |
-| `manuscrito/en/highlights.md` | `6db3b59d92f3ccd3595150881c958d4509805ac486aef4bbede9875972bdd9f9` |
-| `manuscrito/en/manuscrito_en.qmd` | `bbdda31a10b6919b459d2cd38ca060df9cdcdbc90399397f938b465dfbb93dd0` |
-| `manuscrito/en/material_suplementario_en.qmd` | `e69a243d3b9b28bb7be3e2d58689f3c149c6ef6ef7f98aacbc0f27705346e578` |
-| `manuscrito/es/manuscrito.qmd` | `4f86f92f009e078f76014b2a6ac702ad7a0527fbece1f2658f5762cef4c21b8a` |
-| `manuscrito/es/material_suplementario.qmd` | `49ba591be4ca02aeeb95274cb927e42cf45ba89e33cabd526c7eb5c676327a8c` |
-| `manuscrito/es/title_page.qmd` | `b05cfb63037e59a6a185f3001eaff1dcf9c8cdb32a201c9d3ef0d3a9e3443391` |
+| `manuscrito/assets/references.bib` | `dcdc2e8595755c4dedeb570a6e1593d48f25762ea4253e35504e5b8d3b74731f` |
+| `manuscrito/en/cover_letter.qmd` | `34b88f05263f6a5f46c946a55e9d973bcfc58595f1a5c789006696267ad191a8` |
+| `manuscrito/en/highlights.md` | `7a21cffed6d02fc861a7b273a4d92a217dddc60e5f70833eb124b1eae31cfb0f` |
+| `manuscrito/en/manuscrito_en.qmd` | `ae33383c5b097e25ff4daa214cbed80484f7588d112801a19d5bbbd1a1c8498b` |
+| `manuscrito/en/material_suplementario_en.qmd` | `fa2ccafde713e7d3fbe5b21bf4887fd199c7bfc4114ee32b4340a6e005692e52` |
+| `manuscrito/es/manuscrito_es.qmd` | `20d9e7d07ecdb4c9d27369ce60960f26fcf4d5a794b8cd53b52172c64ae2aea3` |
+| `manuscrito/es/material_suplementario_es.qmd` | `49ba591be4ca02aeeb95274cb927e42cf45ba89e33cabd526c7eb5c676327a8c` |
+| `manuscrito/es/title_page_es.qmd` | `a081387408f7148e7a6c8d14cdcc9f528fa5e199e2bc7a51bc039bc8963edc93` |
 | `requirements-lock.txt` | `40efedc46c62696b847ac9d7c56f579cb10f6bff1bbf265bba4fc71d34ef0374` |
 | `scripts/00_generar_grilla_nacional.py` | `dd1c31e8a2dec10a408e7041cb256283685a2825b861c7de24559830d57084ea` |
 | `scripts/00_validar_datos.py` | `6afb27a086297bc0b352f8356a309f371ecf5da4b582d822636617c8103beb19` |
@@ -187,8 +203,8 @@
 | `scripts/07_evaluacion_test_2024.py` | `d5da7be9c01b747fce5c0f6643aa5f1ef8286ce8771730f3eb0a79d392d5348a` |
 | `scripts/08_analisis_shap.py` | `8c8999370ddeabc7f1f9798a8e4e41daaf5a1d541d1eaa3857e866236ff52d6a` |
 | `scripts/09_servicio_alerta.py` | `dbfdc676b997104ebaabe38fcaa60a9ffa9d559dd9d3adcf10d95e13d1c7df85` |
-| `scripts/10_generar_figuras_manuscrito.py` | `c69f3557a149f5a1bf53bc51b484997c01c41b015ef1de2b5be1923f5a4ca83a` |
-| `scripts/10b_generar_figura_benchmarking.py` | `6dbec95bf0afc948d15a32edfeb7c309a1ec00f270842f7da10e8313dac5d93e` |
+| `scripts/10_generar_figuras_manuscrito.py` | `253059918a976761cadeb08c17008df6772edfe504a4cd0667d07fb3dd5b1634` |
+| `scripts/10b_generar_figura_benchmarking.py` | `f1fa9586f0c7e702178910494b3edd81b0e6dfae2b09808532d819668eb1ed07` |
 | `scripts/11_exportar_geotiff.py` | `e522b995c41da8465861287744f82002dd31cf252d003ac4577104538826615e` |
 | `scripts/12_generar_dashboard_interactivo.py` | `996bf88213bff88b410cae92aa01cf1c905c67b4778098f97847a442d2f08e39` |
 | `scripts/13_benchmarking_modelos.py` | `2b7499d069a1083d33b6c37ed34382d27680996a706feef801440b4096900efd` |
@@ -255,13 +271,27 @@
 | `scripts/69g_entrenar_evaluar_g0.py` | `c53d766094e05ace78946e0d6dc77cbed4b218659675c7902e6cf41199e45d1c` |
 | `scripts/69h_sensibilidad_g0.py` | `ae395816cd943941ea893e5ce013867f024acce2fc60f88d7b2a24cb82929382` |
 | `scripts/69i_sensibilidad_buffer_g0.py` | `3282a4c75308881de3a554645a8604e174335f2dc3193eb33ce109098e72e6cb` |
-| `scripts/70_verificar_envio.py` | `22e1fcea8f959f021d6fee5913332e75597f800939457c7b690bee0b0cd7321a` |
+| `scripts/70_verificar_envio.py` | `0409b4bf8b06981893f4eb5ddf676241a39adea67dba2ba0fc9a7fed82777362` |
 | `scripts/71_indice_suplementario.py` | `2574433b6d01700c795392278475f319ca3cb720046c8f391dc179b787089074` |
 | `scripts/72_preparar_submission.py` | `68aecf597a4b9907a021dfd4a303b67b578603d03bbdc2ca329489275698dfd4` |
+| `scripts/73_ablation_control_permutado.py` | `be70ded54ceba1cf045e6af6ebfbad9c7d387764b4d5bd5d1079f1bfdc9e54db` |
+| `scripts/74_sensibilidad_enmascaramiento_recurrencias.py` | `8fb34953c53f3e1fdac11248ce4bf2d9bb5978701b7ba69982bd93348e388130` |
+| `scripts/75_diagnostico_ruteo_m3_m2.py` | `76c979389a33840ad337290a5bddb3562b1743391fc574f974d3b01056a5f3d4` |
+| `scripts/76_cuantificar_rezago_mapbiomas.py` | `ce5523feef272d111239c6402b294d33b7b9255c491dc703b2a4c2306438d854` |
+| `scripts/77_benchmark_x86_64.py` | `35a747852db211a122ae3f140f2f71991f93e00f22e3a494383330a3f2912382` |
+| `scripts/78_consolidar_benchmark_arquitectura.py` | `80c0868b264fa9497b670005d32a930ed18ec1c3167f3343ff3036a6ed2fb41e` |
+| `scripts/79_fig01_dem_continental.py` | `491a5d661f29ccf46b087103c8c535caac23646b5e2c76996c2cea08baf8340e` |
+| `scripts/81_falsos_positivos_cobertura.py` | `c748c2bb882108bcdd54e775ca9be9aac384bc11c90400f0b95c5a244183a53d` |
+| `scripts/82_diagnostico_radio_propagacion.py` | `6e041b6d3d16460debd7052919d0b8c0bf059c9ca797bfc1fd0168125d004122` |
 | `scripts/99_normalizar_formatos.py` | `644b01fe6c0f9578229220642a873f8e0859ae00987030d7da8a408e2cf27dd1` |
+| `scripts/check_privacy.py` | `0b51c70b57341d0648ba8326c5d49169813a257332495f3c9bbec151bf491c86` |
 | `scripts/fig01_contract.py` | `97c61d99bca6e315b1cf132368613463d7806cdc4ffa07cbb22784f43e482998` |
-| `scripts/render_manuscrito.sh` | `bb2fbd75f6fda56167daf93c1e22e349bf0684340fbc2f72484473e2815f4339` |
+| `scripts/format_docx.py` | `8031e900264553f117856072a94ae93307aca7ef3fe60a3a9e3651c765a26613` |
+| `scripts/normalize_docx.py` | `dc9342bc34f00c36b560c9c7af94507a63bd04fa3a65f7a99b8caa12f43286c7` |
+| `scripts/render_manuscrito.sh` | `79037c588a61ea28edb40155105e69b7a34ab9695ae1b3afb5f3e6b93a5964ff` |
 | `scripts/run_all.sh` | `e6fe738ff607cb1b5e1ee63c77c7fb2ce7333fb81d87bc94804a1963d23f3d3b` |
+| `scripts/run_post_render.sh` | `38e27fd3e75c5102f8e832e6981fa06fc2a658c97e8cbf6d37f6e572343a2788` |
+| `scripts/set_journal.py` | `a0b9e0bc9effa01d54732ae584a504828da085b61c7cae0ef2e310af929288e0` |
 | `src/__init__.py` | `efd54d37a0c2d1e59c2560ff196564e40100907906c65b3ad8d8f82d628bc27c` |
 | `src/alerta.py` | `645947c580a4f93ad5d9fc2ae11f5c8a347cb1994324b9e1143c0228f10f6643` |
 | `src/biomasa.py` | `3a7e4cefd59ea78dc19d2a1e1ae941a8c8c2d5b6b6d0f4cdc28258c5af782e98` |
