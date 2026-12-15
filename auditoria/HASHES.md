@@ -1,17 +1,17 @@
 # SHA-256 hash audit
 
-- Generado: 2026-12-15T12:34:30
-- Commit: `f825228b0255f65e23a9360f744b2fdbcdf36b87`
-- Archivos: 305
+- Generado: 2026-12-15T12:50:35
+- Commit: `cb05d2b96a1ae8e36d2fa4a792513786b6c1744b`
+- Archivos: 306
 
 | Archivo | SHA-256 |
 |---|---|
 | `.vscode/settings.json` | `59a205e272e6f0c6b7459bea9e059039c736e6d7b749ac7ffb08714e2a21f232` |
-| `.zenodo.json` | `2a6a7671f25e658b9257f927b639b31ffed90228f71739debd3e39711a0b6a21` |
-| `CITATION.cff` | `36be86bcb54200de68263d88c8961eef9d154588cc28c09a57e4104160332c6e` |
+| `.zenodo.json` | `1002b19831c0bd4ddd53ae8bcb0c81e5ef080d5d063a1b7215acbcd2db542dea` |
+| `CITATION.cff` | `6dad0f4678cc4f51c2b5a09f7db5aaf21c488adf1904bebf82b28c4d8af1732f` |
 | `LICENSE` | `a86a8344102356a5d348f74c4294c3b2db530e8cdbe4bf3214e83ac4491bf6d2` |
 | `Makefile` | `f1f3c662009e79fbb286a944207c632f7068e3b7f7235fb0f2b73262357427d3` |
-| `README.md` | `ee21e7129be868ff9f462f5f97aaf77a3a3295221ad75c218ee1fcc786d499c4` |
+| `README.md` | `a1cdfec6e9f9b7e4c79c10aa1d3c36750277b01f9da1edbd7240c5d7337f6b83` |
 | `_quarto.yml` | `4e3cceee18d826411f1ec3360001d0ac6218df3d3ba5f6927d68ffa955f901e3` |
 | `auditoria/g0_externa/H4_comparacion_chaco.md` | `aa72b64b68244bd88f546ccd02f33f3ecdfece619d4bec147d4211992a5f89c0` |
 | `auditoria/g0_externa/H4_shares.csv` | `9330085db22ad0456595718655cac5dfbd33baa6a191e605a8250321cc135a55` |
@@ -37,10 +37,10 @@
 | `auditoria/g0_externa/sensibilidad_armonizacion_g0.csv` | `12c8708d04d63549224fa2aa0e0e689eb7d084f5a9d5a4f67239ea43597d6cc6` |
 | `auditoria/g0_externa/sensibilidad_buffer_g0.csv` | `4e054e370c802b42d559415e7a8a45b39d301b01f44f699ab3492c7f3a932c65` |
 | `docs/ADR_AUDITORIA.md` | `3744e29bf8f802cc5dac23e4d001403530b5c3667dc372bef35752306bfdf047` |
-| `docs/CHECKLIST_ENVIO.md` | `a6d3e8090331c5798d42d8b83d54f4bdfa9f91282b4be00035951e0c5c1efe8c` |
+| `docs/CHECKLIST_ENVIO.md` | `1eb3fd7020bdd6e58c9ae348db68e23204b1721dce74932db2ce112a33c10540` |
 | `docs/CHECKLIST_TRIPOD.md` | `a8e355947e1070ce93c7d87ef373ade40473327d4f65b76351938bc0bacd4fcf` |
 | `docs/HISTORIAL_PLANES.md` | `275ad132a1ec2b9f198d8f6da0c5581507ee50d16f192d657d7c2acdb8e4d631` |
-| `docs/MANUAL_USUARIO_Y_TUTORIAL.md` | `f3e479d0013ffe853c15b2b415cccd923207d3769f04d83c494fdbab8c8fe704` |
+| `docs/MANUAL_USUARIO_Y_TUTORIAL.md` | `d0898d8b8bf7e68adf7c24ddde4d2a9621f30dcd332e5060e58fc991b565a9bf` |
 | `docs/PROTOCOLOS_METODOLOGICOS.md` | `aeb466783d917e438df54dae7c522c822ac88b71083d492ce28a80044bc2910e` |
 | `docs/PROTOCOLO_DESIDENTIFICACION.md` | `f70c01ec47dc480fe73e1313a07d416288dd48b0bf704a5078594b2b8c368cba` |
 | `docs/RESULTADOS_FASE1_R1.md` | `bf6f72ce7bab787cbe207bb4df452d7d2addcc47ae28f5445a9033ccad1dfbea` |
@@ -48,8 +48,8 @@
 | `entregables/README.md` | `19c0976f7d8940381bbcc20fbcd71c69f432ad317509f91313066397bc7b34c2` |
 | `entregables/en/cover_letter.docx` | `3bf1359a84dce4d68c0c2f2282cc999bc8cfff1f2f01a66ae3ac7e9d708b73b1` |
 | `entregables/en/highlights.docx` | `fb00819c6eabc835b6a09b42d522c0230b6201796b713041f59559ab27f52e88` |
-| `entregables/en/manuscrito_en.docx` | `aed52a8a157ab8914d9eb1d172cd7cca09cbeb48b73bc6ed5449032920bc49aa` |
-| `entregables/en/material_suplementario_en.docx` | `0dcfefc913cbaa15caab1b21f1679ad1f91fdf6234facc15cd301119b491d5b9` |
+| `entregables/en/manuscrito_en.docx` | `7399cf7a210c083dac35eadc7ac284d1eb7bfa18bf43a2c0eabe52c849fa9fa8` |
+| `entregables/en/material_suplementario_en.docx` | `782f004f2ce6286f7bb65b3637eaf7df05bad89f3a6e2467e79608503a3c7414` |
 | `entregables/en/material_suplementario_navegable.docx` | `99ecb48222d10da140ee1a2e5089bbcd2123808831579a82f37cdaa3019ce1c2` |
 | `entregables/en/response_to_reviewers_en.docx` | `426d76f0dbd50c8129c535e428014182a6d35fba20e10db163f267cdf8af18d7` |
 | `entregables/fuentes/figuras/fig01_arquitectura_impacto_nature.png` | `07bed0a42c5e5af24e4738afb4dbb369102ca8cb54cea13156577180877e8ea4` |
@@ -66,16 +66,16 @@
 | `entregables/fuentes/figuras/modo1_regional.png` | `2801f53c7ca7d3ff84c134ec1c643a23fd028bc00176202f0361828ef0ff3c80` |
 | `entregables/fuentes/figuras/modo2_truecolor_viirs.png` | `9b02830b6c5a8b60e7f3f6c847d695826978b31b60e70b94be12f329828dc997` |
 | `entregables/fuentes/figuras/modo3_swir_viirs.png` | `653f05ce31610ce6fb9899cac078222fd92f061ca190275acd6d42c853299db1` |
-| `entregables/fuentes/figuras/supp_fig01_shap.png` | `2e485000abda32db26157ab4c46e6c4a1ad59dbd196a76e5fafeb4fde97243f4` |
-| `entregables/fuentes/figuras/supp_fig02_ablacion.png` | `d45850b1f816095bd0d17138a5b3c9253a863d6ed28421001de7265365fb831d` |
-| `entregables/fuentes/figuras/supp_fig03_cost_loss.png` | `dd07963a1ffac6981587bbda8c459276f060c0559863bf5673523bd67973739c` |
-| `entregables/fuentes/figuras/supp_fig04_net_benefit.png` | `5b050af14347c315010273f003e7ff41905454e8e49e4889a105d3435b4222d5` |
-| `entregables/fuentes/figuras/supp_fig05_rolling_origin.png` | `8ed6d2ee06763a7f8e94328062dd28cd108d0765573f70aadef4d54debbb3589` |
-| `entregables/fuentes/figuras/supp_fig06_sensibilidad_umbral.png` | `d2f94a520cef7239bc041d7ab4721a05a3b4e86ddf1c1e15016b83168c0c9043` |
-| `entregables/fuentes/figuras/supp_fig07_permutation_importance.png` | `a69c0cfc56ec3bceb9af96d5eddd6b4592998f29a67fc34187800ae0576b45a4` |
-| `entregables/fuentes/figuras/supp_fig08_presupuesto_alertas.png` | `e45e4afeece326cca4e2e30ba49c04dc70c5cffd2638ef64f2b2a8d4afb36348` |
-| `entregables/fuentes/figuras/supp_fig09_external_boqueron.png` | `e75ed12befa63ed52d62d2892f53f7049ea3db418276cb93e02794a6a2b55d19` |
-| `entregables/fuentes/figuras/supp_fig10_external_formosa.png` | `6a1e4ff7e2e9e4b861d17e53e0c4219e89e9b91fcedc86b9359bdf0205c7af60` |
+| `entregables/fuentes/figuras/supp_fig01_shap.png` | `23efb8529a809545392dd67be30a5c06e55b0e4528a8cb444aa2e77bbe68b674` |
+| `entregables/fuentes/figuras/supp_fig02_ablacion.png` | `933246122136ee2d045d439a220efb217a3eac3396ba5737deac8330fc642613` |
+| `entregables/fuentes/figuras/supp_fig03_cost_loss.png` | `13f814549638a1d5934a39236341f3c6b7ca8075ce9e695e8acad7ab8a638650` |
+| `entregables/fuentes/figuras/supp_fig04_net_benefit.png` | `8f5229c6782d58aae601a950efc30471a80a0769c70452a2b5e5546a8e7b97d6` |
+| `entregables/fuentes/figuras/supp_fig05_rolling_origin.png` | `56bcf1c5f9a56697a186eb674576e1feb4cd54b67a3a5adb45cddaa7416cffd4` |
+| `entregables/fuentes/figuras/supp_fig06_sensibilidad_umbral.png` | `0c089f38be646488c4866319c919a5186fbbfcb3092c60c2c09c04955a074e72` |
+| `entregables/fuentes/figuras/supp_fig07_permutation_importance.png` | `9ec8858c73c5028ba96709f771cbdc134171643bb73947a8201f7a8107233b0d` |
+| `entregables/fuentes/figuras/supp_fig08_presupuesto_alertas.png` | `6fecc34dcc746f699183a11fe2bda487b5842757262d8b0ab1e5427d4455365d` |
+| `entregables/fuentes/figuras/supp_fig09_external_boqueron.png` | `0382dd7ed383723e34772d7f2b20d3b67d75ea0abf1c6679e2dec9b24cf50dd8` |
+| `entregables/fuentes/figuras/supp_fig10_external_formosa.png` | `bfa67ce60c8a27e7a55ca07b9342baf0fb26ad63599e0aad3251683d105b1a9a` |
 | `entregables/fuentes/tablas/tabla00_validacion_datos.csv` | `6b7d9e1c62e7a41f4839a36885868dbea900cf73e81b1cacc81f17fc36f0597c` |
 | `entregables/fuentes/tablas/tabla02_metricas_desempeno_modelos.csv` | `db78b46c810dff789bf18835bc9757599d71eab770113d6a4485f56dcb51caad` |
 | `entregables/fuentes/tablas/tabla02_metricas_por_anio.csv` | `7b9d69387c0996afe99bb5d6601233c4894c613de3c1597c04d542733b0f6c3f` |
@@ -158,9 +158,9 @@
 | `entregables/fuentes/tablas/tablaS44_diagnostico_radio_propagacion.csv` | `714b981635fb8c6b26726c306dfa0c670ea3ae90eada98ce9b3afb8145d85feb` |
 | `entregables/fuentes/tablas/tablaS4_perfil_computacional.csv` | `4b772a7f6a29304f7269755263c8db2f2c404fdc98bbe8af42a5de925adb6f7d` |
 | `entregables/fuentes/tablas/tablaS5_prediccion_conforme.csv` | `c4d82a7a6ba11e30cfda27b3dc53ece7bc31a554494dae39fbf5472bea411c34` |
-| `entregables/maestros/figuras_maestro.pdf` | `9d401cad2ff7d666002bc2ae73f35bd475d4cd59ccef4b2b739ebb4def2f18f4` |
+| `entregables/maestros/figuras_maestro.pdf` | `16756a7c966e7f5826825f541e84398e96a5af41b5b54315eb89a39c5f5d273d` |
 | `entregables/maestros/graphical_abstract.png` | `9917366ef6d361f7767b41dec0d0beb24824c118e2212f5c67b726a06797409f` |
-| `entregables/maestros/tablas_maestro.xlsx` | `33b192ae02c8e8e8c60876eca608fb32d62bde568688ec3b93e4dace84695e60` |
+| `entregables/maestros/tablas_maestro.xlsx` | `c4a76818e25846f8960074238ae3ceafef4dce67fbfd047c339f413ee16f4ad0` |
 | `entregables/web/cover_letter.html` | `3d2b762a1acfd2482874d001abc2fba36fd18def2ab8195ccff5e6be0dd42ef4` |
 | `entregables/web/dashboard_alerta_interactivo.html` | `a30b60a2cd074cee0deffe58b1fe2e9822ce46c502c0bb627efe0d6da8a4b982` |
 | `entregables/web/manuscrito_en.html` | `2b28afe21818e9c33989f007c1a524aa274b0584c4bf8197e1f4d0b1895a5b57` |
@@ -173,11 +173,11 @@
 | `manuscrito/assets/references.bib` | `dcdc2e8595755c4dedeb570a6e1593d48f25762ea4253e35504e5b8d3b74731f` |
 | `manuscrito/en/cover_letter.qmd` | `34b88f05263f6a5f46c946a55e9d973bcfc58595f1a5c789006696267ad191a8` |
 | `manuscrito/en/highlights.md` | `7a21cffed6d02fc861a7b273a4d92a217dddc60e5f70833eb124b1eae31cfb0f` |
-| `manuscrito/en/manuscrito_en.qmd` | `ae33383c5b097e25ff4daa214cbed80484f7588d112801a19d5bbbd1a1c8498b` |
-| `manuscrito/en/material_suplementario_en.qmd` | `fa2ccafde713e7d3fbe5b21bf4887fd199c7bfc4114ee32b4340a6e005692e52` |
-| `manuscrito/es/manuscrito_es.qmd` | `20d9e7d07ecdb4c9d27369ce60960f26fcf4d5a794b8cd53b52172c64ae2aea3` |
-| `manuscrito/es/material_suplementario_es.qmd` | `49ba591be4ca02aeeb95274cb927e42cf45ba89e33cabd526c7eb5c676327a8c` |
-| `manuscrito/es/title_page_es.qmd` | `a081387408f7148e7a6c8d14cdcc9f528fa5e199e2bc7a51bc039bc8963edc93` |
+| `manuscrito/en/manuscrito_en.qmd` | `bd452ab94f7c2518a1f4515b4cb9334dac42d5d3e5aeec4940eda9c2e10dfaa5` |
+| `manuscrito/en/material_suplementario_en.qmd` | `909b0bf69aa15033871546fb2a036866d25ee95bc892770c47c520c1609edeb9` |
+| `manuscrito/es/manuscrito_es.qmd` | `bf32c23fd8cbbe1d4baf7a1f09bed8b36a35a04a6c73270aefa4b274f878790f` |
+| `manuscrito/es/material_suplementario_es.qmd` | `dd18fff42b768112024a8101ae8d3f75db7e5df75bf46cdc8018d269ff7769f2` |
+| `manuscrito/es/title_page_es.qmd` | `8b738cac8fe1057a9b962310139651f84b3dca5ce25d6fe58d2b1fac9ba9ca76` |
 | `requirements-lock.txt` | `40efedc46c62696b847ac9d7c56f579cb10f6bff1bbf265bba4fc71d34ef0374` |
 | `scripts/00_generar_grilla_nacional.py` | `dd1c31e8a2dec10a408e7041cb256283685a2825b861c7de24559830d57084ea` |
 | `scripts/00_validar_datos.py` | `6afb27a086297bc0b352f8356a309f371ecf5da4b582d822636617c8103beb19` |
@@ -249,7 +249,7 @@
 | `scripts/53b_figura_rolling.py` | `c5790f97a787a4398d9b869e30df0b028140c377248f7fcde13065cce6a755e8` |
 | `scripts/54_estabilidad_semillas.py` | `75a714171f7822a2d7fbdd74156e42e13ae3f075de3004f88325d2d436c795f9` |
 | `scripts/55_contexto_local_indices.py` | `7f435e8c11139f61acf24220dc3d164af9dfd60d52c0bd48293d9502b656f63f` |
-| `scripts/56_sensibilidad_umbral.py` | `bd97237a36e36901a345c906383f2cf878c088ce816c96eb07ad57706806b0ef` |
+| `scripts/56_sensibilidad_umbral.py` | `c84c9a4a17efc78183c607833b3ca7df1cf38e57fc5c46a664a96a216724cb85` |
 | `scripts/57_validacion_adversarial.py` | `a14ee30478e199a4b6bf07d196213daebcb4fe2de35f716a36beaba64e3165cd` |
 | `scripts/59_generar_hashes.py` | `25551ef71278a02b18a249ad7bd795351319d55ffcf974e285a51e28d81504bf` |
 | `scripts/60_control_negativo_permutacion.py` | `5411bdd39488c98c56bf650c9202a73a6836883bf5698f56d12441733c0577e5` |
@@ -260,7 +260,7 @@
 | `scripts/65_nubes_era5.py` | `f6ac93cfbb6d58f6920822d2478de47d9b65ac2552437b1a5a7b9988022ef935` |
 | `scripts/66_gate_sin_gate.py` | `9e076a3abcf9d2a9ef43105b16985499a6ea582c6e2f9834aeffeee2ec806546` |
 | `scripts/67_muestreo_1_20_real.py` | `06373081e5df2559930ad1a82ee7363cd68356e1af8da1c73f54b128c559db45` |
-| `scripts/68_external_boqueron.py` | `85a5a3d44cca1cbfe5f2045a05acf0a9a2268f60669c12a13b573d5a126148ee` |
+| `scripts/68_external_boqueron.py` | `bbe5ccaeb1f3e7a800c799ff057f686778849595291bcb6be7cfd0c193ffff16` |
 | `scripts/69_generar_maestros.py` | `5f2060af87618594bb503f06fd208b72a76dc9665b48d754f586ec84af06e75a` |
 | `scripts/69a_preparar_formosa.py` | `497b61107300046fa37840cda15b642c298563c6ca5a4dc92bebbdd1cdbf397f` |
 | `scripts/69b_clima_formosa.py` | `e39e1720c14bc909a73b6817fcea9622a8fc17a6b70c30f7cd8a8569a9596c95` |
@@ -283,13 +283,14 @@
 | `scripts/79_fig01_dem_continental.py` | `491a5d661f29ccf46b087103c8c535caac23646b5e2c76996c2cea08baf8340e` |
 | `scripts/81_falsos_positivos_cobertura.py` | `c748c2bb882108bcdd54e775ca9be9aac384bc11c90400f0b95c5a244183a53d` |
 | `scripts/82_diagnostico_radio_propagacion.py` | `6e041b6d3d16460debd7052919d0b8c0bf059c9ca797bfc1fd0168125d004122` |
+| `scripts/83_refrescar_figuras_suplementarias.py` | `bba82f3faa57458cbbfa064c10dc71e657532500b6b053595f218c316e897086` |
 | `scripts/99_normalizar_formatos.py` | `644b01fe6c0f9578229220642a873f8e0859ae00987030d7da8a408e2cf27dd1` |
 | `scripts/check_privacy.py` | `0b51c70b57341d0648ba8326c5d49169813a257332495f3c9bbec151bf491c86` |
 | `scripts/fig01_contract.py` | `97c61d99bca6e315b1cf132368613463d7806cdc4ffa07cbb22784f43e482998` |
 | `scripts/format_docx.py` | `8031e900264553f117856072a94ae93307aca7ef3fe60a3a9e3651c765a26613` |
 | `scripts/normalize_docx.py` | `dc9342bc34f00c36b560c9c7af94507a63bd04fa3a65f7a99b8caa12f43286c7` |
 | `scripts/render_manuscrito.sh` | `79037c588a61ea28edb40155105e69b7a34ab9695ae1b3afb5f3e6b93a5964ff` |
-| `scripts/run_all.sh` | `e6fe738ff607cb1b5e1ee63c77c7fb2ce7333fb81d87bc94804a1963d23f3d3b` |
+| `scripts/run_all.sh` | `815f94822fda03ec1e3447495d3114a4368b6c6132b8af7ab3b04d761b3ffb82` |
 | `scripts/run_post_render.sh` | `38e27fd3e75c5102f8e832e6981fa06fc2a658c97e8cbf6d37f6e572343a2788` |
 | `scripts/set_journal.py` | `a0b9e0bc9effa01d54732ae584a504828da085b61c7cae0ef2e310af929288e0` |
 | `src/__init__.py` | `efd54d37a0c2d1e59c2560ff196564e40100907906c65b3ad8d8f82d628bc27c` |
